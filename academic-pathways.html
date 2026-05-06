@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Academic Pathways | CareerGuide for Teens</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!-- Shared header: current page is highlighted with the active class. -->
+    <header class="topbar">
+      <a class="brand" href="homepage.html#home" aria-label="CareerGuide for Teens home">
+        <span>CareerGuide</span>
+        <small>for Teens</small>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="homepage.html#home">Home</a>
+        <a href="explore-careers.html">Explore Careers</a>
+        <a class="active" href="academic-pathways.html">Academic Pathways</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Academic Pathways page: lets users compare routes after SPM or STPM. -->
+      <section class="pathways-page" aria-labelledby="pathways-title">
+        <div class="pathways-heading">
+          <h1 id="pathways-title">Academic Pathways</h1>
+          <p>Choose your current level to see available pathways.</p>
+        </div>
+
+        <div class="pathway-tabs" role="tablist" aria-label="Academic pathway level">
+          <button class="pathway-tab active" type="button" data-pathway-tab="spm">After SPM</button>
+          <button class="pathway-tab" type="button" data-pathway-tab="stpm">After STPM</button>
+        </div>
+
+        <!-- Pathway shown by default when "After SPM" is active. -->
+        <section class="academic-map active" data-pathway-panel="spm" aria-label="Pathway after SPM">
+          <article class="academic-step">
+            <span class="academic-icon school" aria-hidden="true">
+              <svg viewBox="0 0 90 90">
+                <path d="M17 38L45 18l28 20" fill="#2f9eea" stroke="#17134f" stroke-width="4" stroke-linejoin="round"></path>
+                <rect x="24" y="36" width="42" height="39" fill="#e8f6ff" stroke="#17134f" stroke-width="4"></rect>
+                <circle cx="45" cy="29" r="5" fill="#ffe167" stroke="#17134f" stroke-width="3"></circle>
+                <path d="M34 49h22M34 59h22M34 69h22" stroke="#17134f" stroke-width="4" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <h2>SPM</h2>
+            <p>Choose your subject stream</p>
+          </article>
+
+          <span class="academic-arrow" aria-hidden="true"></span>
+
+          <article class="academic-step">
+            <span class="academic-icon diploma" aria-hidden="true">
+              <svg viewBox="0 0 90 90">
+                <rect x="22" y="22" width="48" height="24" rx="5" fill="#ffc533" stroke="#17134f" stroke-width="4"></rect>
+                <path d="M32 45l-8 29 14-9 12 11 8-31z" fill="#d94d91" stroke="#17134f" stroke-width="4" stroke-linejoin="round"></path>
+                <circle cx="35" cy="34" r="5" fill="#fff" stroke="#17134f" stroke-width="3"></circle>
+                <path d="M48 30h16M48 38h14" stroke="#17134f" stroke-width="4" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <h2>STPM / Matriculation / Diploma</h2>
+            <p>Choose the right education path</p>
+          </article>
+
+          <span class="academic-arrow" aria-hidden="true"></span>
+
+          <article class="academic-step">
+            <span class="academic-icon degree" aria-hidden="true">
+              <svg viewBox="0 0 90 90">
+                <path d="M12 34l33-17 33 17-33 17z" fill="#238ee4" stroke="#17134f" stroke-width="4" stroke-linejoin="round"></path>
+                <path d="M26 43v17c12 8 26 8 38 0V43" fill="#238ee4" stroke="#17134f" stroke-width="4" stroke-linejoin="round"></path>
+                <path d="M63 43v20" stroke="#17134f" stroke-width="4" stroke-linecap="round"></path>
+                <circle cx="63" cy="68" r="4" fill="#ffc533" stroke="#17134f" stroke-width="3"></circle>
+              </svg>
+            </span>
+            <h2>Bachelor's Degree</h2>
+            <p>At public or private universities</p>
+          </article>
+
+          <span class="academic-arrow" aria-hidden="true"></span>
+
+          <article class="academic-step">
+            <span class="academic-icon career" aria-hidden="true">
+              <svg viewBox="0 0 90 90">
+                <rect x="20" y="18" width="50" height="42" rx="5" fill="#ffd55e" stroke="#17134f" stroke-width="4"></rect>
+                <circle cx="45" cy="38" r="13" fill="#238ee4" stroke="#17134f" stroke-width="4"></circle>
+                <path d="M45 45v-9" stroke="#fff" stroke-width="5" stroke-linecap="round"></path>
+                <path d="M34 70h22M45 60v10" stroke="#17134f" stroke-width="4" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <h2>Career</h2>
+            <p>Achieve your goals and build your future</p>
+          </article>
+        </section>
+
+        <!-- Alternate pathway shown when the user selects "After STPM". -->
+        <section class="academic-map" data-pathway-panel="stpm" aria-label="Pathway after STPM">
+          <article class="academic-step">
+            <span class="academic-icon diploma" aria-hidden="true">
+              <svg viewBox="0 0 90 90">
+                <rect x="22" y="22" width="48" height="24" rx="5" fill="#ffc533" stroke="#17134f" stroke-width="4"></rect>
+                <path d="M32 45l-8 29 14-9 12 11 8-31z" fill="#d94d91" stroke="#17134f" stroke-width="4" stroke-linejoin="round"></path>
+                <circle cx="35" cy="34" r="5" fill="#fff" stroke="#17134f" stroke-width="3"></circle>
+              </svg>
+            </span>
+            <h2>STPM / Diploma</h2>
+            <p>Review your results and preferred field</p>
+          </article>
+
+          <span class="academic-arrow" aria-hidden="true"></span>
+
+          <article class="academic-step">
+            <span class="academic-icon degree" aria-hidden="true">
+              <svg viewBox="0 0 90 90">
+                <path d="M12 34l33-17 33 17-33 17z" fill="#238ee4" stroke="#17134f" stroke-width="4" stroke-linejoin="round"></path>
+                <path d="M26 43v17c12 8 26 8 38 0V43" fill="#238ee4" stroke="#17134f" stroke-width="4" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <h2>Bachelor's Degree</h2>
+            <p>Apply for a related university programme</p>
+          </article>
+
+          <span class="academic-arrow" aria-hidden="true"></span>
+
+          <article class="academic-step">
+            <span class="academic-icon career" aria-hidden="true">
+              <svg viewBox="0 0 90 90">
+                <rect x="20" y="18" width="50" height="42" rx="5" fill="#ffd55e" stroke="#17134f" stroke-width="4"></rect>
+                <circle cx="45" cy="38" r="13" fill="#238ee4" stroke="#17134f" stroke-width="4"></circle>
+                <path d="M34 70h22M45 60v10" stroke="#17134f" stroke-width="4" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <h2>Career</h2>
+            <p>Start internships, training, and career applications</p>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="academic-pathways.js"></script>
+  </body>
+</html>

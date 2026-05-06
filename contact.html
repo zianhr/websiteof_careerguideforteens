@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us | CareerGuide for Teens</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!-- Shared header: Contact is highlighted as the active page. -->
+    <header class="topbar">
+      <a class="brand" href="homepage.html#home" aria-label="CareerGuide for Teens home">
+        <span>CareerGuide</span>
+        <small>for Teens</small>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="homepage.html#home">Home</a>
+        <a href="explore-careers.html">Explore Careers</a>
+        <a href="academic-pathways.html">Academic Pathways</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="about.html">About</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Contact page: simple form layout for users to send a message. -->
+      <section class="contact-page" aria-labelledby="contact-page-title">
+        <div class="contact-copy">
+          <h1 id="contact-page-title">Contact Us</h1>
+          <p>We'd love to hear from you!</p>
+
+          <form class="contact-form">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" autocomplete="name">
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email">
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5"></textarea>
+            </label>
+            <button class="primary-action" type="submit">Send Message</button>
+          </form>
+        </div>
+
+        <div class="contact-visual" aria-label="Envelope with message icon">
+          <svg viewBox="0 0 560 380" role="img">
+            <title>Message envelope illustration</title>
+            <path d="M120 315c56-42 132-42 194-29 79 16 144 2 201-38v67z" fill="#dfe5ff"></path>
+            <g>
+              <path d="M378 73c-49-47-151-30-161 40-8 55 39 92 91 85l57 41-12-54c46-19 61-79 25-112z" fill="#7a5cff"></path>
+              <circle cx="273" cy="124" r="12" fill="#fff"></circle>
+              <circle cx="324" cy="124" r="12" fill="#fff"></circle>
+              <circle cx="375" cy="124" r="12" fill="#fff"></circle>
+            </g>
+            <path d="M105 304c-1-67 28-113 82-140 10 69-17 113-82 140z" fill="#27b982" stroke="#17875d" stroke-width="6" stroke-linejoin="round"></path>
+            <path d="M100 307c-34-52-29-98 15-139 35 55 30 102-15 139z" fill="#47cf95" stroke="#17875d" stroke-width="6" stroke-linejoin="round"></path>
+            <path d="M456 304c1-67-28-113-82-140-10 69 17 113 82 140z" fill="#27b982" stroke="#17875d" stroke-width="6" stroke-linejoin="round"></path>
+            <path d="M462 307c34-52 29-98-15-139-35 55-30 102 15 139z" fill="#47cf95" stroke="#17875d" stroke-width="6" stroke-linejoin="round"></path>
+            <rect x="150" y="169" width="260" height="145" rx="10" fill="#ffc533" stroke="#17134f" stroke-width="7"></rect>
+            <path d="M150 181l130 91 130-91v133H150z" fill="#ffcf4d" stroke="#17134f" stroke-width="7" stroke-linejoin="round"></path>
+            <path d="M185 108h190l40 74-135 96-135-96z" fill="#fff" stroke="#17134f" stroke-width="7" stroke-linejoin="round"></path>
+            <path d="M214 153h132M214 184h132M214 215h88" stroke="#73a7e8" stroke-width="10" stroke-linecap="round"></path>
+            <path d="M150 314l102-83M410 314l-102-83" stroke="#e99c1e" stroke-width="7" stroke-linecap="round"></path>
+            <path d="M98 319h364" stroke="#8ebad1" stroke-width="6" stroke-linecap="round"></path>
+          </svg>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
